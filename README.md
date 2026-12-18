@@ -1,6 +1,6 @@
 # One Weather Forecast That Sounded Like A Threat
 
-[![make.fun bounty](https://make.fun/badge/u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc.svg)](https://make.fun/competitions/u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc)
+[![make.fun](https://make.fun/badge/u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc.svg)](https://make.fun/bounty/u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc?utm_source=github&utm_medium=readme&utm_campaign=u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc)
 [![rank](https://make.fun/badge/u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc/janiyabautista613/weather-forecast-dec18/rank.svg)](https://make.fun/competitions/u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc)
 [![reward](https://make.fun/badge/u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc/janiyabautista613/weather-forecast-dec18/reward.svg)](https://make.fun/competitions/u-mellow-orca-60-1687-one-weather-forecast-that-2e363ddc)
 
